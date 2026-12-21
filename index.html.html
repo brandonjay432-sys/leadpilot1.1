@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LeadPilot helps small businesses capture customer inquiries, organize leads, and respond faster with simple automation.">
+<title>LeadPilot — Turn inquiries into customers</title>
+<style>
+:root{--ink:#101828;--muted:#667085;--blue:#315efb;--blue2:#2147d8;--pale:#eef3ff;--line:#e6eaf2;--bg:#fbfcff;--green:#12a36d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:76px;display:flex;align-items:center;border-bottom:1px solid #f0f2f6;background:rgba(255,255,255,.92);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}.nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:-.7px}.logo{width:34px;height:34px;border-radius:11px;background:var(--blue);display:grid;place-items:center;color:white;font-weight:900;box-shadow:0 5px 14px #315efb40}.navlinks{display:flex;align-items:center;gap:28px;color:#475467;font-size:14px}.navlinks a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;background:var(--blue);color:#fff;font-weight:700;font-size:14px;border:1px solid var(--blue);cursor:pointer;transition:.2s}.btn:hover{background:var(--blue2);transform:translateY(-1px)}.btn.secondary{background:#fff;color:var(--ink);border-color:var(--line)}.btn.small{padding:9px 14px}.hero{padding:88px 0 76px;background:radial-gradient(ellipse at 78% 12%,#e8eeff 0,transparent 34%),linear-gradient(180deg,#fbfcff,#fff)}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#edf2ff;color:#2449c7;border:1px solid #dce5ff;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:750;letter-spacing:.3px}.dot{width:7px;height:7px;background:#16a36b;border-radius:50%}h1{font-size:clamp(42px,5.4vw,66px);line-height:1.04;letter-spacing:-3px;margin:22px 0 18px;max-width:650px}h1 span{color:var(--blue)}.lead{font-size:18px;color:var(--muted);max-width:540px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.micro{font-size:12px;color:#7a8496;margin-top:16px}.dashboard{background:#fff;border:1px solid #e5eaf4;border-radius:18px;padding:20px;box-shadow:0 24px 70px #1c326414;transform:rotate(1deg)}.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.dash-title{font-weight:800;font-size:14px}.live{font-size:11px;color:#07865a;background:#e9faf3;padding:5px 9px;border-radius:30px;font-weight:750}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#f8faff;border:1px solid #edf0f7;border-radius:11px;padding:12px}.stat b{display:block;font-size:21px;letter-spacing:-.8px}.stat small{font-size:10px;color:var(--muted)}.lead-table{margin-top:15px;border:1px solid var(--line);border-radius:11px;overflow:hidden}.lead-row{display:grid;grid-template-columns:1.2fr 1fr auto;gap:8px;padding:11px 12px;border-bottom:1px solid #f0f2f6;font-size:11px;align-items:center}.lead-row:last-child{border:0}.lead-row.head{background:#fafbfe;color:#8992a2;font-size:10px;font-weight:750}.pill{background:#eaf8f1;color:#09865a;border-radius:30px;padding:4px 7px;font-size:9px;font-weight:750}.pill.new{background:#edf2ff;color:#315efb}.section{padding:82px 0}.section.tint{background:var(--bg)}.center{text-align:center}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.4px;color:var(--blue);font-weight:800}.section h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1.7px;line-height:1.15;margin:12px 0}.sub{color:var(--muted);max-width:620px;margin:0 auto;font-size:16px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}.card{border:1px solid var(--line);border-radius:15px;padding:24px;background:white}.ico{height:42px;width:42px;border-radius:12px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-size:20px;margin-bottom:17px}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px;text-align:left}.stepnum{font-size:12px;font-weight:800;color:var(--blue);background:#edf2ff;border-radius:8px;padding:7px 10px;display:inline-block;margin-bottom:14px}.step h3{margin:0 0 7px}.step p{margin:0;color:var(--muted);font-size:14px}.pricing{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:760px;margin:38px auto 0;text-align:left}.price-card{border:1px solid var(--line);border-radius:16px;padding:26px;background:#fff;position:relative}.price-card.featured{border:2px solid var(--blue);box-shadow:0 12px 35px #315efb12}.tag{position:absolute;right:17px;top:17px;background:#edf2ff;color:var(--blue);font-size:10px;font-weight:800;padding:5px 8px;border-radius:20px}.price{font-size:38px;letter-spacing:-1.7px;font-weight:850;margin:12px 0 4px}.price small{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:0}.price-card p{color:var(--muted);font-size:13px}.checks{padding:0;list-style:none;margin:20px 0}.checks li{margin:10px 0;font-size:13px;color:#344054}.checks li:before{content:"✓";color:var(--green);font-weight:900;margin-right:9px}.demo-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;align-items:start;margin-top:38px}.demo-copy p{color:var(--muted)}.demo-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 10px 35px #1c32640a}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:12px;font-weight:750;color:#344054}input,select,textarea{width:100%;padding:11px 12px;border:1px solid #dce2ec;border-radius:9px;font:inherit;font-size:13px;background:#fff;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #315efb18}textarea{min-height:88px;resize:vertical}.formnote{font-size:11px;color:#8992a2;margin:12px 0 0}.success{display:none;background:#eaf8f1;color:#087b52;padding:13px;border-radius:9px;font-size:13px;margin-top:14px}.faq{max-width:760px;margin:35px auto 0;text-align:left}.faq details{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{font-weight:750;cursor:pointer}.faq p{color:var(--muted);font-size:14px;margin-bottom:0}.cta{background:#14234b;color:#fff;border-radius:20px;padding:46px;text-align:center}.cta h2{margin-top:0}.cta p{color:#c4cde3;max-width:550px;margin:0 auto 23px}.cta .btn{background:#fff;color:#193bba;border-color:#fff}footer{padding:30px 0;border-top:1px solid var(--line);color:#7b8495;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot strong{color:var(--ink);font-size:15px}
+@media(max-width:800px){.hero-grid,.demo-grid{grid-template-columns:1fr}.hero{padding:60px 0}.dashboard{transform:none}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:20px}.navlinks{gap:13px}.navlinks a:not(.btn){display:none}.pricing{grid-template-columns:1fr}.section{padding:62px 0}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}h1{letter-spacing:-2px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.cta{padding:32px 20px}.foot{align-items:flex-start;flex-direction:column}.stats{gap:6px}.stat{padding:9px}.stat b{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">L</span>LeadPilot</a>
+  <nav class="navlinks"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#demo">Live demo</a><a class="btn small" href="#demo">Try the demo</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow"><span class="dot"></span> SIMPLE AUTOMATION FOR SMALL BUSINESS</div>
+    <h1>Turn more inquiries into <span>customers.</span></h1>
+    <p class="lead">Stop losing track of potential customers. LeadPilot helps organize new inquiries, send quick confirmations, and keep every lead in one simple place.</p>
+    <div class="actions"><a class="btn" href="#demo">Try the live demo →</a><a class="btn secondary" href="#pricing">See packages</a></div>
+    <div class="micro">Straightforward setup · No complicated software · Built around your business</div>
+  </div>
+  <div class="dashboard" aria-label="Illustrative lead management dashboard">
+    <div class="dash-top"><div class="dash-title">LeadPilot · Lead overview</div><span class="live">● DEMO DATA</span></div>
+    <div class="stats"><div class="stat"><small>NEW LEADS</small><b>24</b><small>This month</small></div><div class="stat"><small>FOLLOW-UPS</small><b>08</b><small>To review</small></div><div class="stat"><small>RESPONSES</small><b>19</b><small>Confirmation sent</small></div></div>
+    <div class="lead-table"><div class="lead-row head"><span>CUSTOMER</span><span>SERVICE</span><span>STATUS</span></div>
+      <div class="lead-row"><b>Jordan M.</b><span>Lawn care</span><span class="pill new">New</span></div>
+      <div class="lead-row"><b>Taylor R.</b><span>Deep cleaning</span><span class="pill">Contacted</span></div>
+      <div class="lead-row"><b>Alex P.</b><span>Quote request</span><span class="pill">Replied</span></div>
+      <div class="lead-row"><b>Casey W.</b><span>Maintenance</span><span class="pill new">New</span></div>
+    </div>
+    <div class="micro">Illustrative preview — not a live customer account.</div>
+  </div>
+</div></section>
+<section class="section"><div class="wrap center"><div class="kicker">What we set up</div><h2>A smoother way to handle new customers.</h2><p class="sub">A lightweight system that helps your team respond consistently without adding another complicated platform.</p>
+<div class="cards">
+  <article class="card"><div class="ico">↗</div><h3>Capture inquiries</h3><p>Give visitors a clear form to request a quote, ask a question, or tell you what service they need.</p></article>
+  <article class="card"><div class="ico">✉</div><h3>Send confirmations</h3><p>Send a clear acknowledgement so customers know their message was received.</p></article>
+  <article class="card"><div class="ico">▦</div><h3>Organize every lead</h3><p>Keep contact details and requests in a shared spreadsheet your team can review and follow up on.</p></article>
+</div></div></section>
+<section class="section tint" id="how"><div class="wrap center"><div class="kicker">How it works</div><h2>Simple from first click to follow-up.</h2><p class="sub">We set up the pieces, test the workflow, and show your team how to use it.</p>
+<div class="steps"><div class="step"><span class="stepnum">STEP 01</span><h3>A customer reaches out</h3><p>They fill out a short form on your website or shareable quote-request page.</p></div><div class="step"><span class="stepnum">STEP 02</span><h3>Your team gets notified</h3><p>The inquiry is added to your lead sheet and an authorized business inbox receives a notification.</p></div><div class="step"><span class="stepnum">STEP 03</span><h3>The customer gets confirmation</h3><p>An automatic acknowledgement lets them know their request arrived. Your team handles the actual follow-up.</p></div></div>
+</div></section>
+<section class="section" id="pricing"><div class="wrap center"><div class="kicker">Transparent pricing</div><h2>Pick the setup that fits.</h2><p class="sub">One-time setup pricing for a straightforward starter system. Final scope is confirmed before work begins.</p>
+<div class="pricing">
+  <article class="price-card"><h3>Starter</h3><div class="price">$199 <small>/ one-time setup</small></div><p>For businesses that need a better way to collect and organize inquiries.</p><ul class="checks"><li>Customized inquiry form</li><li>Lead tracking spreadsheet</li><li>Customer confirmation email</li><li>Business email notification</li><li>Testing and handover guide</li></ul><a class="btn secondary" href="#demo">Ask about Starter</a></article>
+  <article class="price-card featured"><span class="tag">POPULAR</span><h3>Pro</h3><div class="price">$299 <small>/ one-time setup</small></div><p>For businesses that also want a simple web presence and booking link.</p><ul class="checks"><li>Everything in Starter</li><li>Basic Google Sites website</li><li>Appointment booking link</li><li>Brand colors and business details</li><li>Walkthrough and handover guide</li></ul><a class="btn" href="#demo">Ask about Pro</a></article>
+</div><p class="formnote">Third-party services may have their own limits, terms, or paid upgrades. Ongoing maintenance is not included unless agreed separately.</p>
+</div></section>
+<section class="section tint" id="demo"><div class="wrap"><div class="center"><div class="kicker">Try it yourself</div><h2>Test a sample inquiry.</h2><p class="sub">Submit the demo form to see the on-page confirmation experience.</p></div>
+<div class="demo-grid"><div class="demo-copy"><h3>See how the customer experience feels.</h3><p>This sample shows the kind of short, clear form we can customize for a service business. The live demo runs in your browser only.</p><p><strong>Want a system for your business?</strong> Send a message with your business name and what you need. We'll discuss the setup before any work begins.</p><a class="btn secondary" href="mailto:hello@leadpilot.example?subject=LeadPilot%20setup%20question">Email about a setup</a><p class="formnote">Replace the example email address before publishing this site.</p></div>
+<form class="demo-box" id="leadForm"><div class="formgrid">
+  <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Jordan Smith"></div>
+  <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" required placeholder="jordan@example.com"></div>
+  <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="(555) 123-4567"></div>
+  <div class="field"><label for="service">Service needed</label><select id="service" name="service"><option>Request a quote</option><option>Book a service</option><option>Ask a question</option><option>Other</option></select></div>
+  <div class="field full"><label for="details">How can we help?</label><textarea id="details" name="details" placeholder="Tell us a little about what you need..."></textarea></div>
+  <div class="field full"><button class="btn" type="submit">Submit sample inquiry →</button></div>
+</div><div class="success" id="success" role="status">✓ Demo submitted! In a real client setup, this is where the connected form would save the lead and trigger the agreed email notifications.</div><p class="formnote">Demo only: this form does not transmit or save your information.</p></form>
+</div></div></section>
+<section class="section"><div class="wrap"><div class="cta"><h2>Ready to stop losing track of inquiries?</h2><p>Tell us how customers currently contact your business. We'll help map out a simple setup that fits your workflow.</p><a class="btn" href="mailto:hello@leadpilot.example?subject=Let's%20talk%20about%20LeadPilot">Talk about a setup →</a></div></div></section>
+<section class="section tint"><div class="wrap center"><div class="kicker">Questions</div><h2>Good to know.</h2><div class="faq">
+<details><summary>Does LeadPilot guarantee more customers?</summary><p>No. The system helps capture and organize inquiries and acknowledge requests. The business is responsible for service quality, pricing, and following up with leads.</p></details>
+<details><summary>Do I need to replace my current website?</summary><p>Not necessarily. The inquiry form can often be linked from an existing website. A simple website can be included in the Pro package.</p></details>
+<details><summary>Who owns the accounts and customer information?</summary><p>The business should own its accounts and customer records. Access, retention, and handling of customer information should be agreed before setup.</p></details>
+<details><summary>Are there monthly fees?</summary><p>The listed packages are one-time setup prices. Third-party platforms may change their free-plan limits or offer paid features. Any ongoing support would be agreed separately.</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>LeadPilot</strong><div>Simple automation for small business.</div></div><div>© <span id="year"></span> LeadPilot. Demo website.</div></div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('leadForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  if(!this.reportValidity()) return;
+  document.getElementById('success').style.display='block';
+  this.reset();
+});
+</script>
+</body>
+</html>
